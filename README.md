@@ -44,4 +44,4 @@ The worker polls the queue for readability and simplicity. This is at-least-once
 
 The Compose deployment is local only. The API has no authentication. Before a production rollout add identity, authorization, rate limits, schema migrations, durable retry limits, monitoring, secure secrets and database backups. CI runs the unit tests on .NET 8.
 
-> AI-assisted learning project. Source and validation notes are being added; not an independently verified production deployment.
+> AI-assisted learning project. See VALIDATION.md for verification limits; not a production deployment.
